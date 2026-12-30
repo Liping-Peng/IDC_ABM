@@ -29,13 +29,14 @@ IDC_ABM/
 │       └── tree_detail                  # Agent-level network logs, individual R, and infectiousness pairs
 └── source_data/                         # Source data for paper figures (Figures 3–7)
     ├── README.md                        # Overview of figure source datasets
-    ├── SourceData_Figure3_(Lyh).xlsx    # Baseline metrics (Household only)
-    ├── SourceData_Figure4_(Lyall).xlsx  # Baseline metrics (All settings)
-    ├── SourceData_Figure5a_(Lyh).xlsx   # Matched baselines (Household only)
-    ├── SourceData_Figure5b_(Lyall).xlsx # Matched baselines (All settings)
-    ├── SourceData_Figure6.xlsx          # Intervention effectiveness grid
-    ├── SourceData_Figure7a_(Lyh).xlsx   # Strategy effectiveness in matched AR groups (Household only)
-    └── SourceData_Figure7b_(Lyall).xlsx # Strategy effectiveness in matched AR groups (All settings)
+    ├── SourceData_Fig3.xlsx             # Main text Figure 3
+    ├── SourceData_Fig4.xlsx             # Main text Figure 4
+    ├── SourceData_Fig5.xlsx             # Main text Figure 5
+    ├── SourceData_app_FigS4.xlsx        # Supplementary Figure S4
+    ├── SourceData_app_FigS5.xlsx        # Supplementary Figure S5
+    ├── SourceData_app_FigS6.xlsx        # Supplementary Figure S6
+    ├── SourceData_app_FigS7.xlsx        # Supplementary Figure S7
+    └── SourceData_app_FigS8.xlsx        # Supplementary Figure S8
 ```
 
 ---
